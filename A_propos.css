@@ -1,0 +1,37 @@
+body{
+    height: 100vh;
+    background: url(Design\ sans\ titre\ \(5\).png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+.contenue{
+    background: rgba(0, 30, 60, 0.25);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    padding: 20px;
+    width: 760px;
+    box-shadow: 20px 10px 35px rgba(107, 182, 255, 0.7);
+    color: white;
+    display: flex;
+    justify-content: center;
+
+}
+*{
+  color: white;
+  letter-spacing: .7px;
+  word-spacing: 2px;
+  font-family: "Tajawal","Inter",sans-serif;
+  font-size: 50px;
+  
+}
+.contenue:hover{
+    background-color: #0f3a63;
+    cursor: pointer;
+    box-shadow: 0 0 0 0;
+}

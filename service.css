@@ -1,0 +1,45 @@
+*{
+  color: white;
+  letter-spacing: .7px;
+  word-spacing: 2px;
+  font-family: "Tajawal","Inter",sans-serif;
+}
+body{
+  background: url(Design\ sans\ titre\ \(5\).png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+.content{
+  background: rgba(0, 30, 60, 0.25);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(10px);
+  border-radius: 15px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  padding: 20px;
+  width: 800px;
+  box-shadow: 10px 10px 35px rgba(107, 182, 255, 0.7);
+}
+h2 {
+  font-family: "Poppins", sans-serif;
+  margin: 11px 5px;
+  letter-spacing: 2px;
+}
+
+p,li {
+  font-family: "Inter", sans-serif;
+  margin: 11px 7px;
+  word-spacing: .7px;
+}
+a{
+  color:white;
+}
+a:hover{
+  color: #6bb6ff;
+}
+header ul li{
+  list-style: none;
+}
+html{
+  scroll-behavior: smooth;
+}

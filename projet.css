@@ -1,0 +1,104 @@
+*{
+    margin: 0;
+    padding: 0;
+    color: white;
+}
+body{
+    height: 100vh;
+    background: url(Design\ sans\ titre\ \(5\).png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    font-family: "Inter", sans-serif;
+
+}
+.contenue{
+    width: 90%;
+    height: 90%;
+    margin: 50px 20px;
+    justify-content: space-evenly;
+    background: rgba(0, 30, 60, 0.25);
+  backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    padding: 20px;
+    box-shadow: 10px 10px 35px rgba(107, 182, 255, 0.7);
+    
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    margin: 20px 20px;
+
+}
+ul{
+    width: 80% ;
+    display: flex;
+    justify-content: space-between;
+    margin-left: 100px;
+    padding: 30px 0;
+    margin: 0 10px;
+    flex-wrap: wrap;
+    overflow: hidden;
+}
+li{
+    list-style: none;
+    justify-content: space-between;
+    display: flex;
+    
+}
+    
+a{
+
+    text-decoration: none;
+    color: white;
+    border: 2px solid white;
+    padding: 7px 10px;
+    display: flex;
+    border-radius: 40px;
+    justify-content: space-between;
+}
+p{
+    margin: 0 5px;
+}
+ul li a:hover {
+    cursor: pointer;
+    background-color: #0f3a63;
+    overflow: hidden;
+    border-color: #6bb6ff;
+    color: #6bb6ff;
+
+}
+a i{
+    color: inherit;
+}
+a:hover p{
+    color: #6bb6ff;
+}
+
+.body{
+    margin: 30px 20px;
+    width: 320px;
+    height: 100%;
+
+}
+h2{
+    width: 250px;
+    margin: 30px 0;
+    font-size: 37px;
+    letter-spacing: .7px;
+    word-spacing: 3px;
+    text-transform: uppercase;;
+}
+.texte p{
+    font-size: 25px;
+    word-spacing: .7px;
+    width: 600px;
+    word-spacing: 2px;
+    font-weight: 500;
+}
